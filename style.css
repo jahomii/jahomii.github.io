@@ -1,39 +1,46 @@
-@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=Protest+Revolution&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
 
 body { font-family: 'Libre Baskerville', serif; 
-    background-color: #eff1e3;
+    background-image: url('Images/Grunge texture.jpg');
+    background-size: cover;
+    background-position: center;
+    background-color: #363636;
 }
 
 p {
-    font-family: 'Libre Baskerville', serif;
-    font-size: 1.3em;
+    font-family: "Space Mono", monospace;
+    font-size: medium;
+    color: #ffffff;
 }
 
 h1{
-    font-size: xxx-large;
+    font-family: "Protest Revolution", sans-serif;
+    font-size: 80px;
+    color: #ffffff;
 }
 
 h2 {
-    font-family: 'Libre Baskerville', serif;
+    font-family: "Protest Revolution", sans-serif;
     font-size: xx-large;
+        color: #ffffff;
 }
 
 section {
-    margin-bottom: 20px;
+    margin-bottom: 1%;
     align-self: center;
 }
 
 .box {
     border: none;
-    padding: 15px;
-    margin: 20px;
+    padding: 1%;
+    margin: 2%;
     background-color: none;
     align-content: center;
 }
 
 .container {
-  width: 60%;
+  width: 90%;
+  padding: auto;
   margin: auto;
 }
 
@@ -42,9 +49,11 @@ hr {
 }
 
 blockquote {
+    font-family: "Space Mono", monospace;
     margin: 2;
     padding: 0;
-    font-size: 1.3em;
+    font-size: medium;
+    color: #ffffff;
 }
 
 #projects {
@@ -54,7 +63,7 @@ blockquote {
 }
 
 #footer {
-    background-image: url('https://file.garden/Z-9X7al_RynAMoGk/portfolio/brick%20wall.jpg');
+    background-image: url('Images/Bricks.jpg');
     background-size: cover;
     background-position: center;
     color: #ffffff;
@@ -72,18 +81,18 @@ li {
 
 .button {
     background-color: #eff1e3;
-    font-family: 'Libre Baskerville', serif;
+    font-family: "Space Mono", monospace;
     color: #000000;
-    padding: 10px 20px;
+    padding: 5%;
     text-align: center;
     text-decoration: none;
-    display: inline-block;
-    font-size: 16px;
-    margin: 4px 2px;
+    font-size: medium;
+    margin: 1%;
     border: none;
     border-radius: 4px;
-    width: 100%;
+    width: 130%;
     transition: all 0.3s ease;
+    vertical-align: middle;
 }
 
 .button:hover {
@@ -159,11 +168,11 @@ nav {
 }
 
 /* Styles for screens up to 768px wide */
-@media (max-width: 768px) {
+@media (max-width: 100%) {
     /* Mobile-specific styles */
 }
 
 /* Styles for screens wider than 768px */
-@media (min-width: 769px) {
+@media (min-width: 100%) {
     /* Desktop-specific styles */
 }
